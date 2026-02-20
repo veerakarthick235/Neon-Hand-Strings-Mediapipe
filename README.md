@@ -46,7 +46,7 @@ pip install mediapipe==0.10.9 protobuf==3.20.3 opencv-python numpy
 ## ▶️ Run
 
 ```bash
-python neon_hand_strings.py
+python app.py
 ```
 
 Press **ESC** to exit.
